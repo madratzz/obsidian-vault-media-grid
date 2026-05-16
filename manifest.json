@@ -1,0 +1,10 @@
+{
+  "id": "vault-media-grid",
+  "name": "Vault Media Grid",
+  "version": "0.3.1",
+  "minAppVersion": "1.5.0",
+  "description": "Applies configurable live frontmatter-driven columns and lightbox previews to media-grid callouts.",
+  "author": "Vault Agent",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}

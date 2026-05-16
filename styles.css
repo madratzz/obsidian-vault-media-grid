@@ -1,0 +1,128 @@
+.steam-media-grid {
+  width: 100%;
+}
+
+.callout[data-callout="steam-media-grid"] {
+  background: transparent;
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+
+.callout[data-callout="steam-media-grid"] > .callout-title {
+  display: none;
+}
+
+.callout[data-callout="steam-media-grid"] > .callout-content {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(var(--steam-media-grid-columns, 2), minmax(0, 1fr));
+  width: 100%;
+}
+
+.callout[data-callout="steam-media-grid"] > .callout-content > * {
+  margin: 0;
+  min-width: 0;
+}
+
+.callout[data-callout="steam-media-grid"] > .callout-content > p {
+  display: contents;
+}
+
+.callout[data-callout="steam-media-grid"] .internal-embed,
+.callout[data-callout="steam-media-grid"] .media-embed,
+.callout[data-callout="steam-media-grid"] img,
+.callout[data-callout="steam-media-grid"] video {
+  display: block;
+  min-width: 0;
+  max-width: 100%;
+  width: 100%;
+}
+
+.callout[data-callout="steam-media-grid"] img,
+.callout[data-callout="steam-media-grid"] video {
+  border-radius: 6px;
+  height: auto;
+}
+
+.callout[data-callout="steam-media-grid"] img {
+  cursor: zoom-in;
+}
+
+.vault-media-lightbox-container {
+  align-items: stretch;
+  justify-content: stretch;
+  padding: 0;
+}
+
+.vault-media-lightbox-modal {
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  height: 100vh;
+  margin: 0;
+  max-height: none;
+  max-width: none;
+  padding: 0;
+  width: 100vw;
+}
+
+.vault-media-lightbox-modal .modal-close-button {
+  display: none;
+}
+
+.vault-media-lightbox-modal .modal-content {
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  padding: 0;
+  width: 100%;
+}
+
+.vault-media-lightbox-shell {
+  align-items: center;
+  background: rgba(0, 0, 0, 0.9);
+  cursor: zoom-out;
+  display: flex;
+  height: 100%;
+  justify-content: center;
+  width: 100%;
+}
+
+.vault-media-lightbox-media {
+  border-radius: 6px;
+  box-shadow: 0 20px 80px rgba(0, 0, 0, 0.45);
+  cursor: default;
+  height: auto;
+  max-height: calc(100vh - 56px);
+  max-width: calc(100vw - 56px);
+  object-fit: contain;
+  width: auto;
+}
+
+.vault-media-lightbox-media:is(video) {
+  background: #000;
+}
+
+.vault-media-lightbox-close {
+  align-items: center;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 999px;
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  font-size: 18px;
+  height: 38px;
+  justify-content: center;
+  line-height: 1;
+  position: fixed;
+  right: 18px;
+  top: 18px;
+  width: 38px;
+  z-index: 2;
+}
+
+.vault-media-lightbox-close:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
